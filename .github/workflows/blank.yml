@@ -1,0 +1,11 @@
+name: test-work-flow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello Git
+        run: echo this s run by github action
+        
+      - name: Hello parth
+        run: echo this s run by github action parth
