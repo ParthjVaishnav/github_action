@@ -2,12 +2,12 @@ name: Second workflow
 on: push
 jobs:
     Hello:
-      runs-on:ubuntu-latest
-      steps: 
-        -name: hello job
-         run: echo "good morning"
+      runs-on: ubuntu-latest
+      steps:
+        - name: hello job
+          run: echo "good morning"
     Bye:
-      runs-on:ubuntu-latest
-      steps: 
-        -name: bye job
-         run: echo "good bye"
+      runs-on: ubuntu-latest
+      steps:
+        - name: bye job
+          run: echo "good bye"
