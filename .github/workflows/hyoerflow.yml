@@ -4,10 +4,10 @@ jobs:
     Hello:
       runs-on:ubuntu-latest
       steps: 
-        -name:hello job
-         run:echo "good morning"
+        -name: hello job
+         run: echo "good morning"
     Bye:
       runs-on:ubuntu-latest
       steps: 
-        -name:bye job
-         run:echo "good bye"
+        -name: bye job
+         run: echo "good bye"
