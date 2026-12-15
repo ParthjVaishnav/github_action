@@ -1,5 +1,5 @@
-name:Second workflow
-on:push
+name: Second workflow
+on: push
 jobs:
     Hello:
       runs-on:ubuntu-latest
